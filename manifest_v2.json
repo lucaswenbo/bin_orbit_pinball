@@ -21,55 +21,57 @@
   "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "0.0.0",
+      "version": "1.2.0",
       "file_name": "downloads/星轨弹球-REDMIWatch6-v1.2.bin",
-      "versionCode": 0
+      "versionCode": 66048
     },
     "xmb10": {
-      "version": "0.0.0",
+      "version": "1.2.0",
       "file_name": "downloads/星轨弹球-小米手环10-v1.2.bin",
-      "versionCode": 0
+      "versionCode": 66048
     },
     "xmb10p": {
-      "version": "0.0.0",
+      "version": "1.2.0",
       "file_name": "downloads/星轨弹球-小米手环10Pro-v1.2.bin",
-      "versionCode": 0
+      "versionCode": 66048
     },
     "xmb10nfc": {
-      "version": "0.0.0",
+      "version": "1.2.0",
       "file_name": "downloads/星轨弹球-小米手环10-v1.2.bin",
-      "versionCode": 0
+      "versionCode": 66048
     },
     "xmb9": {
-      "version": "0.0.0",
+      "version": "1.2.0",
       "file_name": "downloads/星轨弹球-小米手环9-v1.2.bin",
-      "versionCode": 0
+      "versionCode": 66048
     },
     "xmb9p": {
-      "version": "0.0.0",
+      "version": "1.2.0",
       "file_name": "downloads/星轨弹球-小米手环9Pro-v1.2.bin",
-      "versionCode": 0
+      "versionCode": 66048
     },
     "xmws4": {
-      "version": "0.0.0",
+      "version": "1.2.0",
       "file_name": "downloads/星轨弹球-XiaomiWatchS4-46mm-v1.2.bin",
-      "versionCode": 0
+      "versionCode": 66048
     },
     "xmws3": {
-      "version": "0.0.0",
+      "version": "1.2.0",
       "file_name": "downloads/星轨弹球-XiaomiWatchS3-v1.2.bin",
-      "versionCode": 0
+      "versionCode": 66048
     },
     "xmb11": {
-      "version": "0.0.13",
+      "version": "0.0.14",
       "file_name": "downloads/Orbit-xmb11-13.bin",
-      "versionCode": 13
+      "versionCode": 14
     },
     "xmb11nfc": {
-      "version": "0.0.13",
+      "version": "0.0.14",
       "file_name": "downloads/Orbit-xmb11nfc-13.bin",
-      "versionCode": 13
+      "versionCode": 14
     }
   },
-  "ext": {}
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
 }
