@@ -1,0 +1,65 @@
+{
+  "item": {
+    "id": "979893598744",
+    "restype": "watchface",
+    "name": "星轨弹球",
+    "description": "🌌 星轨弹球\n\n抬腕看时间，点一下，开启一场星际弹球挑战！\n\n将经典弹球玩法融入日常表盘，搭配蓝紫色霓虹星空、动态挡板和物理碰撞效果，随时随地来上一局。\n\n✨ 特色功能\n\n- 蓝紫色星际街机主题\n- 重力、惯性与物理碰撞\n- 左右独立挡板操控\n- 大数字时间、日期、星期及电量显示\n- 最高分挑战，支持重新开始\n- 游戏与日常表盘一键切换\n\n 🎮 玩法介绍\n\n点击 GO 开始游戏，轻触左右半屏控制对应挡板，将小球弹向上方，撞击星星和闪电获得积分。\n\n小心别让小球从挡板之间掉落！\n\n点击游戏顶部即可随时返回时间页面。\n\n看看你能拿到多少分！",
+    "preview": [
+      "media/file_000000007b949212bb2ce1195e108567.jpg",
+      "media/file_0000000084fc91f4938f1116dfe4669c.jpg",
+      "media/file_000000000da091f8ade87805ba5eeb88.jpg"
+    ],
+    "icon": "media/file_00000000916c920dbade771102718127.png",
+    "cover": "media/file_00000000135491f5b473c670844992a4.jpg",
+    "author": [
+      {
+        "name": "boluwwww",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "0.0.0",
+      "file_name": "downloads/星轨弹球-REDMIWatch6-v1.2.bin",
+      "versionCode": 0
+    },
+    "xmb10": {
+      "version": "0.0.0",
+      "file_name": "downloads/星轨弹球-小米手环10-v1.2.bin",
+      "versionCode": 0
+    },
+    "xmb10p": {
+      "version": "0.0.0",
+      "file_name": "downloads/星轨弹球-小米手环10Pro-v1.2.bin",
+      "versionCode": 0
+    },
+    "xmb10nfc": {
+      "version": "0.0.0",
+      "file_name": "downloads/星轨弹球-小米手环10-v1.2.bin",
+      "versionCode": 0
+    },
+    "xmb9": {
+      "version": "0.0.0",
+      "file_name": "downloads/星轨弹球-小米手环9-v1.2.bin",
+      "versionCode": 0
+    },
+    "xmb9p": {
+      "version": "0.0.0",
+      "file_name": "downloads/星轨弹球-小米手环9Pro-v1.2.bin",
+      "versionCode": 0
+    },
+    "xmws4": {
+      "version": "0.0.0",
+      "file_name": "downloads/星轨弹球-XiaomiWatchS4-46mm-v1.2.bin",
+      "versionCode": 0
+    },
+    "xmws3": {
+      "version": "0.0.0",
+      "file_name": "downloads/星轨弹球-XiaomiWatchS3-v1.2.bin",
+      "versionCode": 0
+    }
+  },
+  "ext": {}
+}
