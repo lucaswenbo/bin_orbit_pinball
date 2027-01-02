@@ -21,54 +21,54 @@
   "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "1.2.0",
-      "file_name": "downloads/星轨弹球-REDMIWatch6-v1.2.bin",
-      "versionCode": 66048
+      "version": "1.5.2",
+      "file_name": "downloads/Orbit-xmrw6-1.5.2.bin",
+      "versionCode": 66818
     },
     "xmb10": {
-      "version": "1.2.0",
-      "file_name": "downloads/星轨弹球-小米手环10-v1.2.bin",
-      "versionCode": 66048
+      "version": "1.5.2",
+      "file_name": "downloads/Orbit-xmb10-1.5.2.bin",
+      "versionCode": 66818
     },
     "xmb10p": {
-      "version": "1.2.0",
-      "file_name": "downloads/星轨弹球-小米手环10Pro-v1.2.bin",
-      "versionCode": 66048
+      "version": "1.5.2",
+      "file_name": "downloads/Orbit-xmb10p-1.5.2.bin",
+      "versionCode": 66818
     },
     "xmb10nfc": {
-      "version": "1.2.0",
-      "file_name": "downloads/星轨弹球-小米手环10-v1.2.bin",
-      "versionCode": 66048
+      "version": "1.5.2",
+      "file_name": "downloads/Orbit-xmb10-1.5.2.bin",
+      "versionCode": 66818
     },
     "xmb9": {
-      "version": "1.2.0",
-      "file_name": "downloads/星轨弹球-小米手环9-v1.2.bin",
-      "versionCode": 66048
+      "version": "1.5.2",
+      "file_name": "downloads/Orbit-xmb9-1.5.2.bin",
+      "versionCode": 66818
     },
     "xmb9p": {
-      "version": "1.2.0",
-      "file_name": "downloads/星轨弹球-小米手环9Pro-v1.2.bin",
-      "versionCode": 66048
+      "version": "1.5.2",
+      "file_name": "downloads/Orbit-xmb9p-1.5.2.bin",
+      "versionCode": 66818
     },
     "xmws4": {
-      "version": "1.2.0",
-      "file_name": "downloads/星轨弹球-XiaomiWatchS4-46mm-v1.2.bin",
-      "versionCode": 66048
+      "version": "1.5.2",
+      "file_name": "downloads/Orbit-xmws4-1.5.2.bin",
+      "versionCode": 66818
     },
     "xmws3": {
-      "version": "1.2.0",
-      "file_name": "downloads/星轨弹球-XiaomiWatchS3-v1.2.bin",
-      "versionCode": 66048
+      "version": "1.5.2",
+      "file_name": "downloads/Orbit-xmws3-1.5.2.bin",
+      "versionCode": 66818
     },
     "xmb11": {
-      "version": "0.0.14",
-      "file_name": "downloads/Orbit-xmb11-13.bin",
-      "versionCode": 14
+      "version": "1.5.2",
+      "file_name": "downloads/Orbit-xmb11-1.5.2.bin",
+      "versionCode": 66818
     },
     "xmb11nfc": {
-      "version": "0.0.14",
-      "file_name": "downloads/Orbit-xmb11nfc-13.bin",
-      "versionCode": 14
+      "version": "1.5.2",
+      "file_name": "downloads/Orbit-xmb11nfc-1.5.2.bin",
+      "versionCode": 66818
     }
   },
   "ext": {
